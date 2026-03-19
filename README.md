@@ -212,8 +212,8 @@ pytest collects test_*.py files
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd PlaywrightPython
+   git clone https://github.com/jjkst/playwright-python-bdd.git
+   cd playwright-python-bdd
    ```
 
 2. **Create virtual environment and install dependencies**
