@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Test artifacts
+test-results/
+playwright-report/
+blob-report/
+
+# pytest
+.pytest_cache/
+
+# Environment
+.env
+
+# IDE
+.vs/
+.vscode/
+.idea/
